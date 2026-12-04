@@ -71,3 +71,11 @@ The `-L` / `-M` suffixes are the least / most density variants of the same footp
 - `STM32H723ZGI_UFBGA-144_7x7mm.step`
 - `TE_T4141012051-000.step`
 - `USB3320C-EZK-TR_QFN-32_5x5mm.step`
+
+## Reports
+
+| File | Description |
+|---|---|
+| `Reports/ERC.rpt` | Schematic ERC report (0 errors, 159 warnings) |
+| `Reports/DRC.rpt` | PCB DRC report (0 errors, 49 warnings, 0 unconnected pads) |
+| `ERC_DRC_NOTES.md` | Explanation of the warnings, waivers and recommended actions |
