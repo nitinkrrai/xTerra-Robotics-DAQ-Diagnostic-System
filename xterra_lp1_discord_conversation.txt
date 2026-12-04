@@ -1,0 +1,351 @@
+# #xterra_lp1 (1575503507954343986) — 79 messages
+range: 2026-11-26 .. 2026-12-04
+
+[2026-11-26 13:30] destroier2966 (763251406986805248):
+    Good evening. xTerra has released the electronics problem statement, LP-1. Please note the following guidelines:
+    * The common LP team size of 4 members is enforced.
+    * All rules about LP are applicable.
+    * The doubt redressal link :  https://forms.gle/8MiQYmPWxPWyVVvZ9 Deadline 27th Eod.
+    * Company PoC has been added to this group.
+    * Registration of the team will take place on the official website; final date: 1st Dec EoD
+    [embed] XTERRA  - Low Prep - DOUBT SUBMISSION | Per form submission only one doubt is to be raised.
+Put correct IIT code. Doubts raised from invalid codes won't be raised.
+Be concise and clear with your doubts. | https://forms.gle/8MiQYmPWxPWyVVvZ9
+
+[2026-11-26 13:31] destroier2966 (763251406986805248):
+    Use <@&1575488628438732831>  for doubts
+
+[2026-11-26 13:32] destroier2966 (763251406986805248):
+    The time and date of doubt session will be communicated shortly
+
+[2026-11-27 14:32] destroier2966 (763251406986805248):
+    Doubt session 
+    Tomorrow  4pm
+
+[2026-11-28 09:23] anshul_260612 (1475909245013725234):
+    PFA meet link for the doubt session 
+    
+    link: https://meet.google.com/hbf-ibar-twr
+    [embed] Meet | Real-time meetings by Google. Using your browser, share your video, desktop, and presentations with teammates and customers. | https://meet.google.com/hbf-ibar-twr
+
+[2026-11-28 13:09] anshul_260612 (1475909245013725234):
+    MOM of the doubt session will be shared by tomorrow
+
+[2026-11-28 13:41] nujrahumai (1428970312988623009):
+    <@&1575488628438732831>  
+    
+    A few clarifications:
+    
+    Could you please specify the required bandwidth (slope/ramp rate) for current, voltage, and temperature individually?
+    
+    Should temperature also be sampled in MSPS, like current and voltage? If not, what sampling rate should be used for temperature measurements?
+
+[2026-11-29 03:22] adithyakulkarni (957921431256203316):
+    i have an answer for the student, i forgot his id,
+    the ADC sampling at 1MSPS is acceptable, my previous response to keep current sampling low, was based on the current fluctuations we see on our system, we had an discussion internally , 1MSPS on current and voltage is is fine and feasible, for temperature i don't think we need the same sample rate as there are multiple channels expected.
+
+[2026-11-29 07:10] karan_kp_07 (746760892443656280):
+    <@&1575488628438732831> 
+    
+    A few clarifications: 
+    
+    1. **Continuous current & peak duration:** You mentioned spikes of 80–100 A, an absolute maximum of 150 A, and up to 25 A of reverse current. What is the expected continuous (average) current during normal operation, and what is the typical duration of the peak spikes?
+    
+    2. **Battery power interface:** What connector type and specification does the robot's main battery path use?
+    
+    3. **Host laptop USB specification:** What USB port standard and maximum available current should we assume on the host laptop?
+    
+    4. **Robot CAN port interface:** What connector type and pinout do the robot's top-mounted CAN ports use, and is a CAN ground pin provided on those ports?
+
+[2026-11-29 08:13] adithyakulkarni (957921431256203316):
+    1. the continuous average current draw during normal operations will 30-40 amps, on our current system the typical duration of peak spikes recorded was about 10-100 microseconds, so with 1MSPS sampling it will give you a sample every microseconds, so we will be able to capture the transients
+    2. battery power interface is an XT90 female connector so we can provide a male connector on the input
+    3. go with USB-A 0.5 to 1 amp
+    4. JST-PH type connector 3 pins  H-L-G, yes can ground is provided
+
+[2026-11-29 11:20] terminator595 (718007710079254570):
+    <@&1575488628438732831> 
+    Thermistor choice should be only mentioned in report and have ports only or should it be included in the PCB design too ?
+
+[2026-11-29 12:27] adithyakulkarni (957921431256203316):
+    Connectors only
+
+[2026-11-29 12:28] tonystark_240 (1555824777929695255):
+    <@&1555684426938061002> can you please send the MoM
+
+[2026-11-29 13:47] a_yush.1 (1139807197837139999):
+    <@&1575488628438732831> can we use USB-C if our current specs are not meeting with USB-A
+
+[2026-11-29 14:26] sipspace (1511670867258507354):
+    <@&1575488628438732831> 
+    The XT90 connector specified for the battery connection is inadequate, as its rated continuous and peak current capacities are lower than the system's required current specifications. Can we please get clarity on this?
+
+[2026-11-29 14:46] anshul_260612 (1475909245013725234):
+    PFA MOM of the doubt session
+    [attachment] xTerra_DAQ_PS_MOM.pdf — https://cdn.discordapp.com/attachments/1575503507954343986/1576610423418003487/xTerra_DAQ_PS_MOM.pdf?ex=6b1423e0&is=6b12d260&hm=3c08c857854866aa5d2878f5e264df1b35ae24b4abbfc8ccfdec496eae7fc56f&
+
+[2026-11-29 18:24] ev1lmystery. (1318457745887858711):
+    <@&1575488628438732831> 
+    A few clarifications
+    
+    1. Is 100–150 S/s for temperature per channel or in total?
+    2. The fastest current rise rate (A/micro second)
+
+[2026-11-29 18:25] double._.deuce (1557026557409755147):
+    <@&1575488628438732831> We required a few clarifications:
+    
+    1. Are there any constraints on PCB manufacturing, such as the minimum drill size,  number of layers, and minimum trace width?
+    
+    2. The problem statement mentions the USB type as USB 2.0, which can provide up to 0.5 A of current, but in the meeting yesterday, it was noted that we can extract 0.5 to 1 A. Which one should be followed?
+
+[2026-11-29 18:50] habaneroburrito (840887292864102401):
+    <@&1575488628438732831> Could you please answer the below queries?
+    
+    1. ⁠Temperature at 1 (or 2) MSPS for 25 thermistors is not feasible. Can you clarify if that sampling rate is required for all 25 thermistors?
+    
+    2. ⁠Is the current bandwidth 500 Hz to 1 kHz or 500 kHz to 1 MHz? If we are not trying to maximize bandwidth how do you capute the fast transients?
+    
+    3. ⁠If 1 MSPS is preferred then the bandwidth should be lower than 500kHz, can we know the exact bandwidth so we can design for the required bandwidth?
+    
+    Thanks!
+
+[2026-11-30 02:18] adithyakulkarni (957921431256203316):
+    <@1139807197837139999> yes USB-C and USB -A both can be used, just keep ruggedness in mind
+
+[2026-11-30 02:21] adithyakulkarni (957921431256203316):
+    <@1511670867258507354> the XT90 connector can carry a continuous current of 90amps and peak current of up to 180amps, so this current rating is sufficient for our system
+
+[2026-11-30 03:14] adithyakulkarni (957921431256203316):
+    <@1318457745887858711> <@840887292864102401> yes temperature measurements cannot be done at the same 1MSPS rate, that rate for temperature was not mentioned in the problem statement, this will be something that the teams component selection will enforce, the required rate for temperature measurements is low somewhere between 10-100Hz, the focus for temperature measurements will be towards accuracy and noise rejection 
+    
+    For current measurement, a sampling rate is preferred to capture fast transients associated with events such as actuator stalls, inrush and regeneration, considering the transient durations in the range of 10-100 microseconds, an analog measurement bandwidth of approximately 200kHz is recommended as the design target 
+    
+    Teams are free to optimise the measurement bandwidth, provided adequate transient response, noise performance and measurement accuracy is maintained, appropriate anti-aliasing filtering should also be considered, the optimisation of these parameters is something that the teams can compete on
+
+[2026-11-30 03:22] adithyakulkarni (957921431256203316):
+    <@1557026557409755147> no there are no constraints on PCB manufacturing specs, however cost of production must be considered in this aspect 
+    
+    Consider 0.5 amp current
+
+[2026-11-30 07:02] habaneroburrito (840887292864102401):
+    <@957921431256203316> Does any of the Ethernet peripheral they have on robot supports PSE (Powering a Power over Ethernet system) ? if not are planning to add it in future?
+
+[2026-11-30 09:49] adithyakulkarni (957921431256203316):
+    no no
+
+[2026-11-30 09:49] adithyakulkarni (957921431256203316):
+    No need to add POE
+
+[2026-11-30 12:33] p1x3lph4nt0m (1146060908150411274):
+    For BOM cost, is there any reference website or retailer we have to check from?
+
+[2026-11-30 15:11] u_never_know_me_112 (1556428019164385421):
+    We need these clarifications - 
+    
+    1. Nominal battery voltage given is 48V, it is said that in transient it can go till 100V, but lithium ion battery can’t go till 100V, before that the battery will damage.
+    2. What can we consider the analog bandwidth of the signal measuring battery voltage ?
+
+[2026-11-30 15:46] habaneroburrito (840887292864102401):
+    <@&1575488628438732831> <@957921431256203316>  Could you please answer the following questions?
+    
+    1) Do the current sensing and voltage sensing circuits require isolation from the USB gnd?
+    
+    2) Do both the CAN buses run on 3.3V or do they run on 5V?
+    
+    3) 0.2 deg of sensitivity required expensive Thermistor which in bulk(25), might shoot up the cost , is that fine , or we could relax sensitivity for affordable Thermisto
+    
+    4) you have also mentioned you might vary the nominal resistance of the thermistor, is it in fixed steps (5k,10k,20k etc ) or should we accommodate a continuous range?
+    
+    Thanks!
+
+[2026-11-30 17:05] double._.deuce (1557026557409755147):
+    <@&1575488628438732831> <@957921431256203316> Could you please answer these questions as well?
+    
+    1. ⁠Nominal battery voltage given is 48V, however, it is said that in transient it can go till 100V, but lithium ion battery can’t go till 100V, before that the battery will damage.
+    
+    2.⁠ ⁠What can we consider the analog bandwidth of the signal measuring battery voltage?
+    
+    3. Can Robu.in be used as a reference for the cost of the components?
+
+[2026-12-01 05:35] adithyakulkarni (957921431256203316):
+    <@1556428019164385421> , <@1557026557409755147> 
+    1. yes, the current system is 48V, the DAQ you will be designed to work on different upcoming systems that might be operating at higher system voltage
+    2. the analog bandwidth for voltage measurement can be considered as 200kHz, again students are open to optimize this 
+    <@840887292864102401> 
+    1. no i don't think GND separation is required, but this can be done if the teams decide to, considering the complexity, BOM cost and signal return path
+    2. lets keep both CAN busses on 5V 
+    3. yes the thermistor sensitivity can be relaxed, this can be something teams can compete on, choose the trade-offs wisely
+    4. it will mostly be in fixed steps
+    <@1557026557409755147> 
+    3. yes, it can be, its better to have multiple cost references from different vendors, and alternate component selections
+
+[2026-12-01 09:38] sipspace (1511670867258507354):
+    <@&1575488628438732831> We needed a clarification on the type of Ethernet connector. What type of connector is required and are there any recommendations on the same?
+
+[2026-12-01 09:40] adithyakulkarni (957921431256203316):
+    Rj45 but no specific recommendations
+
+[2026-12-01 14:02] random_nobody30 (498440397748437002):
+    <@&1555633028997582859> is there any limit on no. Of pages in the report?
+
+[2026-12-01 18:20] goatedgod2311 (1426226802128457890):
+    Kindly confirm if the thermistors require 1MSPS sampling or 150SPS per channel or 150SPS aggregate for 25 channels(with reference to Q3.1. And Q4.1. Of the MoM)
+
+[2026-12-01 23:00] rajat_nandkumar_shedshyal (1292017406591373414):
+    <@&1555633028997582859> For the Xterra low prep ps, 
+    1)  What should be the length of the document/report to be provided.
+    2) Also do we have to submit the ppt on 4th December. 
+    3) Submission should be password protected?.
+
+[2026-12-02 09:13] goatedgod2311 (1426226802128457890) (reply):
+    <@&1575488628438732831>
+
+[2026-12-02 11:04] adithyakulkarni (957921431256203316):
+    There is no set limit to the length of the report
+
+[2026-12-02 11:05] adithyakulkarni (957921431256203316):
+    The thermistor question has already been answered <@1426226802128457890> , 1MSPS is not a requirement on temperature measurements
+
+[2026-12-02 11:06] adithyakulkarni (957921431256203316):
+    Not sure about the PPT presentation date
+
+[2026-12-02 12:24] habaneroburrito (840887292864102401):
+    <@957921431256203316> Do we have to accomodate negative voltage measurement as well? If so then our resolution will become half as our range becomes -100 to 100 , is that fine?
+
+[2026-12-02 12:39] adithyakulkarni (957921431256203316):
+    No positive voltage only
+
+[2026-12-02 13:22] rajat_nandkumar_shedshyal (1292017406591373414):
+    <@&1575488628438732831> Can we please get Report submission guidelines? ( How many pages are required in report? )
+
+[2026-12-02 13:30] adithyakulkarni (957921431256203316):
+    There are no requirements as such, quality over quantity is preferred
+
+[2026-12-02 14:56] monk_0915 (1244511973593317376):
+    <@&1575488628438732831> we have few question : 1)  Inline sensing: our power PCB bolts the shunt and a copper busbar to the PCB, so the full current flows in bolted copper bars on the board, not in PCB traces. Does that satisfy "inline and on the PCB, traces must carry the full current", or must the current flow in PCB copper itself?                                                  2)  XT90 rating: the Amass XT90 datasheet rates it 45 A continuous (rise ≤ 85 K, contact resistance ≤ 1.2 mΩ), but the robot runs 80–90 A nominal.
+    - Is 80–90 A continuous, or what is the duty cycle / RMS current over about 10 minutes?
+    - Is the XT90 mandatory, or may we use a higher-rated connector (AS150/XT150), two XT90s in parallel per pole, or bolted lugs?      
+    3). Thermal probes:
+    (a) Are the probe cables shielded? If so, is there a drain wire, and is it already grounded at the robot end?
+    (b) Are any probes mounted on live conductors (cell tabs, windings), and what insulation voltage are they rated for?
+    (c) Can you share the probe types (R25, β) and the cable type/capacitance?
+
+[2026-12-02 14:57] monk_0915 (1244511973593317376):
+    4) Chassis grounding: is the robot frame bonded to the pack negative, or floating?  5)Current resolution vs bandwidth: with a 100 µΩ shunt, the current channel reaches 16 effective bits at about 25 Hz bandwidth or below, 14–15 bits at 100–500 Hz, and about 10.6 bits on 10 µs transient captures. Is that acceptable, and at which bandwidth should "about 16-bit ENOB" apply?    6) Zero-current moments: are there known times when the pack current is zero (idle, contactor open, before the motors are enabled)? We would use them to zero the offset automatically, which matters most for low-current accuracy.        7) Future voltage: what upper bound should we plan for in later systems? This sets the divider, creepage and isolation rating.        8) Enclosure environment: at 90 A the power path dissipates about 30–60 W.
+    - Where is the DAQ mounted, what is the maximum ambient temperature, and is airflow or forced cooling available?
+    - Is a metal or vented enclosure allowed, and what IP rating and size/weight limits apply?
+
+[2026-12-03 17:50] cherryyyontop._ (1181963127177367635):
+    <@957921431256203316> <@&1575488628438732831> Can we submit two docs one, a brief report (around 10-20 pages) and a detailed report?
+
+[2026-12-03 23:01] demonslayrr. (956966468971548786):
+    <@957921431256203316>  Does the detailed firmware plan (as mentioned in the deliverables) require code to be submitted along with the report, or is the report enough?
+
+[2026-12-04 05:06] divyanshudubey5 (871355065024274493):
+    <@&1555684426938061002> Any specific submission guideline for this PS ?
+
+[2026-12-04 07:23] adithyakulkarni (957921431256203316):
+    <@1244511973593317376> 
+    1. yes that counts as inline
+    2.  yes we can move to connectors that have higher current ratings
+    3.  yes they will be shielded, i don't think the robot side grounding is required for the thermal probes, they can be on the laptop GND right? since we are just measuring the temperature, probe example
+     https://robu-prod-media.s3.ap-south-1.amazonaws.com/products/attachments/nvECWZNCImwc2bdQqPi7enSP9urDk3gfziZhbvP6.pdf
+    insulation resistance on the wire is rated upto 100v
+    4. there is no chassis grounding on the robot
+    5. need more clarity on the bandwidth calc, that is the sampling frequency?
+    6. yes when connectors are not connected
+    7. 60V
+    8. the ambient temps will be 16 -50 degrees
+    DAQ will mostly spend its time on the bench, colling options can be explored and recommended,  IP 54 rain protection will do fine we can use rubber caps to ensure that water doesn't get in but other than that no other specific requirements
+    <@1181963127177367635> sure
+    <@956966468971548786> the report is enough
+
+[2026-12-04 07:40] u_never_know_me_112 (1556428019164385421):
+    During the earlier company meet and subsequent doubt clarifications, the company had clarified that the existing connectors were XT90 and that they would be sufficient to handle the required 90 A continuous current, despite the lower ratings mentioned in the datasheet.
+    
+    Since the design has already progressed based on these clarifications, making changes to the connector configuration at this stage would be quite challenging. We would therefore request you to kindly consider the earlier guidance and clarifications provided by the company.
+    <@957921431256203316> <@&1575488628438732831>
+
+[2026-12-04 07:41] adithyakulkarni (957921431256203316):
+    yes i understand
+
+[2026-12-04 07:44] adithyakulkarni (957921431256203316):
+    XT90 is sufficient, so who ever has already designed with XT 90 keep it it is not mandatory to change, for those who have still not chosen can go with different connectors, this aspect will be considered leniently in the evaluation
+
+[2026-12-04 08:52] divyanshudubey5 (871355065024274493) (reply):
+    <@&1555684426938061002> <@&1555633028997582859>
+
+[2026-12-04 09:17] adithyakulkarni (957921431256203316):
+    yes i think that wont be a problem
+
+[2026-12-04 10:03] lakshita0752 (1376452107002970112):
+    [attachment] XTERRA_Low_Prep_Submission_Guidelines.pdf — https://cdn.discordapp.com/attachments/1575503507954343986/1578351105598029874/XTERRA_Low_Prep_Submission_Guidelines.pdf?ex=6b13e183&is=6b129003&hm=6b963f1e724062e54a2ad5bce5ee0819072ae300b214600194e1beb70792e268&
+
+[2026-12-04 10:06] jvax_6810 (761259431932854312) (reply):
+    Is the submission not through the portal? Because the pdf says a Google form link
+
+[2026-12-04 10:08] a_yush.1 (1139807197837139999) (reply):
+    <@957921431256203316>  <@1376452107002970112> it says we need to include firmware details in design report. Can't we submit separate pdfs?
+
+[2026-12-04 10:09] jjjeevan (869912001177088032):
+    <@957921431256203316> we need not submit the presentation because it was mentioned in the PS as deliverables
+
+[2026-12-04 10:11] cu_next_tuesday1600 (682238617770524705) (reply):
+    No presentatuons to be submitted right now.
+
+[2026-12-04 10:11] cu_next_tuesday1600 (682238617770524705):
+    Please coordinate with your contingent admin they have been notified.
+
+[2026-12-04 10:12] lakshita0752 (1376452107002970112) (reply):
+    My bad. Please note that the submission is via Portal.
+
+[2026-12-04 10:13] tonystark_240 (1555824777929695255) (reply):
+    password protected zip right?
+
+[2026-12-04 10:13] cu_next_tuesday1600 (682238617770524705) (reply):
+    Obviously, the basic convention which we have been following.
+
+[2026-12-04 10:16] a_yush.1 (1139807197837139999) (reply):
+    Please confirm this too
+
+[2026-12-04 10:17] lakshita0752 (1376452107002970112) (reply):
+    Include the firmware plan in the design report itself as mentioned in the guidelines.
+
+[2026-12-04 11:15] hividhan (1318169657315692547):
+    Are the submission portal guidelines the same as shared before ?<@682238617770524705>
+
+[2026-12-04 11:42] sipspace (1511670867258507354) (reply):
+    <@957921431256203316> <@&1575488628438732831> <@1376452107002970112> The submission guidelines say that only one such doc is allowed. Can we please get clarity on the same at the earliest.
+
+[2026-12-04 12:02] rajat_nandkumar_shedshyal (1292017406591373414):
+    <@&1575488628438732831> As there are 6-7 parts in PS and since for each part we were asked to mention as part of delievrables about performance analysis, calculations, architecture design and components selection for each section along with firmware, it is easily crossing 15 pages, is that fine? If not what should be the page limit
+
+[2026-12-04 13:02] hividhan (1318169657315692547):
+    <@1376452107002970112> Can we get clarity on the total page limit for the report and or regarding different documents for brief or detailed part
+
+[2026-12-04 13:05] lakshita0752 (1376452107002970112) (reply):
+    You can include the detailed report in the appendix of the same doc.
+
+[2026-12-04 13:06] hividhan (1318169657315692547) (reply):
+    What is the page limit for the brief report ?
+
+[2026-12-04 13:09] lakshita0752 (1376452107002970112):
+    There's no page limit.
+
+[2026-12-04 14:21] pranav_1785 (705350762506747967):
+    What is the naming convention of the zip. As per the general end submission guidelines its LOW _ XTERRA _ IIT CODE but as per the PS specific guidelines it is <IIT CODE>_XTERRA_LowPrep
+
+[2026-12-04 14:23] lakshita0752 (1376452107002970112):
+    Please follow the general end submission guidelines.
+
+[2026-12-04 15:14] kimi_putra (1557082962145579080):
+    <@&1555684426938061002>  <@&1555633028997582859> When will the Google form for zip file password be shared?
+
+[2026-12-04 15:28] double._.deuce (1557026557409755147):
+    <@&1555684426938061002> <@&1555633028997582859> The folder structure in the submission guidelines and the problem statement itself are slightly different. Which one should we follow?
+
+[2026-12-04 16:55] hividhan (1318169657315692547) (reply):
+    Any update on this ??
+
+[2026-12-04 16:56] tonystark_240 (1555824777929695255) (reply):
+    he shared it on techboard
