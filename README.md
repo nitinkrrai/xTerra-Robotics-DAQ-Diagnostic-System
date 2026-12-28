@@ -32,9 +32,7 @@ The hardware was designed and documented using KiCad, including schematic design
 
 The repository contains project documentation, problem statement references and design-related files.
 
-## Achievement
 
-Secured a Top 10 rank among 23 participating IITs in the xTerra DAQ and Diagnostic System problem statement at Inter-IIT Tech Meet 15.0.
 
 ---
 
